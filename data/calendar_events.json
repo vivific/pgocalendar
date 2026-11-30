@@ -8855,7 +8855,156 @@
         }
       ],
       "notes": "December 8 at 10:00 a.m.–December 14 at 8:00 p.m. local time. Free rewards include themed encounters, Golden Razz and Silver Pinap Berries, and a Premium Battle Pass. Deluxe costs US$4.99 (US$6.99 with six extra ranks) and includes further encounters, Premium Battle Passes, an Elite Charged TM, and Rare Candy XL. Claim rewards by December 16 at 8:00 p.m. local time."
+    },
+    {
+      "name": "Pikachu’s Indonesia Journey: 2026",
+      "identifier": "pikachus-indonesia-journey-2026",
+      "type": "event",
+      "start": "2026-12-10",
+      "end": "2026-12-20",
+      "availability": {
+        "type": "regional",
+        "regions": [
+          "Indonesia"
+        ]
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Batik Shirt",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "candy",
+          "action": "catch",
+          "multiplier": 3,
+          "requirement": "Catching Pikachu or Eevee during event hours"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026"
+        }
+      ],
+      "notes": "Daily from 10:00 a.m. to 8:00 p.m. local time. Wild encounters include Batik Shirt Pikachu, Eevee, Bulbasaur, Charmander, Squirtle, Jigglypuff, Oddish, Psyduck, Snorlax, and Dratini, all Shiny-eligible. Event Field Research awards themed encounters."
+    },
+    {
+      "name": "Pikachu’s Indonesia Journey: Timed Research",
+      "identifier": "pikachus-indonesia-journey-timed-research-2026",
+      "type": "timed-research",
+      "start": "2026-12-10",
+      "end": "2027-01-03",
+      "availability": {
+        "type": "regional",
+        "regions": [
+          "Indonesia"
+        ]
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Batik Shirt",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Meltan",
+          "methods": [
+            {
+              "method": "timed-research"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026"
+        }
+      ],
+      "notes": "Available December 10 at 10:00 a.m. through January 3 at 11:59 p.m. local time. Rewards include Batik Shirt Pikachu, Meltan, selected Kanto Pokémon, XP, and a Premium Battle Pass."
+    },
+    {
+      "name": "Pikachu’s Indonesia Journey – Central Park Mall (Jakarta)",
+      "identifier": "pikachus-indonesia-journey-central-park-mall-2026",
+      "type": "collaboration",
+      "start": "2026-12-10",
+      "end": "2026-12-20",
+      "availability": {
+        "type": "onsite",
+        "regions": [
+          "Indonesia"
+        ],
+        "locations": [
+          "Central Park Mall 1 & 2, Jakarta, Indonesia"
+        ]
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Batik Shirt",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "background": true,
+              "requirement": "Onsite raids; chance of a Jakarta Location Background."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Flying with Special Balloons",
+          "methods": [
+            {
+              "method": "lure",
+              "shiny": true,
+              "requirement": "Normal Lure Modules at participating PokéStops."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "lure-duration",
+          "duration_minutes": 120
+        },
+        {
+          "type": "snapshot",
+          "label": "Event-themed snapshot surprise encounters"
+        },
+        {
+          "type": "supply-balloon",
+          "label": "Supply Balloon once per hour"
+        },
+        {
+          "type": "shiny-chance",
+          "action": "lure",
+          "label": "Increased Shiny chance for Pokémon attracted to Lure Modules"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026"
+        }
+      ],
+      "notes": "Daily from 10:00 a.m. to 8:00 p.m. local time. Onsite raids feature Batik Shirt Pikachu, Arcanine, Exeggutor, and Gyarados. Normal Lures attract Flying Pikachu with special balloons, Butterfree, Pidgeotto, Vileplume, Meowth, Victreebel, Ponyta, Slowpoke, Gengar, Krabby, and Starmie."
     }
   ],
-  "updated_at": "2026-11-26T02:15:13.927Z"
+  "updated_at": "2026-11-30T12:01:36.919Z"
 }
