@@ -8197,7 +8197,7 @@
       ]
     },
     {
-      "name": "December 2026 Raid Day",
+      "name": "Clone Special Raid Day",
       "identifier": "raid-day-2026-12-19",
       "type": "raid-day",
       "start": "2026-12-19",
@@ -8208,9 +8208,128 @@
       "sources": [
         {
           "url": "https://pokemongo.com/news/save-the-date-s25"
+        },
+        {
+          "url": "https://pokemongo.com/news/clone-special-raid-day-2026"
         }
       ],
-      "notes": "Featured Pokémon, event hours, and bonuses to be announced."
+      "notes": "December 19, all day. Clone Pikachu (one-star) and Clone Venusaur, Charizard, and Blastoise (three-star) appear in raids approximately 6:00 a.m.–2:00 p.m. and 5:00–9:00 p.m. local time. Armored Mewtwo appears in five-star raids from 2:00–5:00 p.m. with Psystrike. None are Shiny-eligible. Free and US$4.99 ticket bonuses run all day; the Web Store ticket box includes a Premium Battle Pass.",
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Clone",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": false,
+              "requirement": "One-star raids; Approximately 6:00 a.m.–2:00 p.m. and 5:00–9:00 p.m. local time."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Venusaur",
+          "costume": "Clone",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": false,
+              "requirement": "Three-star raids; Approximately 6:00 a.m.–2:00 p.m. and 5:00–9:00 p.m. local time."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Charizard",
+          "costume": "Clone",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": false,
+              "requirement": "Three-star raids; Approximately 6:00 a.m.–2:00 p.m. and 5:00–9:00 p.m. local time."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Blastoise",
+          "costume": "Clone",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": false,
+              "requirement": "Three-star raids; Approximately 6:00 a.m.–2:00 p.m. and 5:00–9:00 p.m. local time."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Mewtwo",
+          "form": "Armored",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": false,
+              "requirement": "Five-star raids, 2:00–5:00 p.m. local time; knows Psystrike."
+            }
+          ]
+        },
+        {
+          "type": "move",
+          "pokemon": "Mewtwo",
+          "form": "Armored",
+          "methods": [
+            {
+              "method": "raid",
+              "exclusive_move": "Psystrike",
+              "requirement": "Catch Armored Mewtwo from five-star raids, 2:00–5:00 p.m. local time."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "remote-raid-limit",
+          "amount": 20,
+          "label": "Remote Raid limit increased to 20",
+          "requirement": "December 18 at 2:00 a.m.–December 20 at 1:59 a.m. PST"
+        },
+        {
+          "type": "raid-passes",
+          "amount": 6,
+          "label": "Up to six free Raid Passes from Gym spins",
+          "requirement": "December 19, midnight–11:59 p.m. local time"
+        },
+        {
+          "type": "raid-passes",
+          "amount": 14,
+          "label": "Up to 14 Raid Passes from Gym spins",
+          "paid": true,
+          "requirement": "US$4.99 event ticket; December 19, midnight–11:59 p.m. local time"
+        },
+        {
+          "type": "rare-candy-xl",
+          "action": "raid",
+          "label": "Increased chance of Rare Candy XL from raids",
+          "paid": true,
+          "requirement": "US$4.99 event ticket; December 19, midnight–11:59 p.m. local time"
+        },
+        {
+          "type": "xp",
+          "action": "raid",
+          "multiplier": 1.5,
+          "paid": true,
+          "requirement": "US$4.99 event ticket; December 19, midnight–11:59 p.m. local time"
+        },
+        {
+          "type": "stardust",
+          "action": "raid",
+          "multiplier": 2,
+          "paid": true,
+          "requirement": "US$4.99 event ticket; December 19, midnight–11:59 p.m. local time"
+        }
+      ]
     },
     {
       "name": "December 2026 Hatch Day",
@@ -9006,5 +9125,5 @@
       "notes": "Daily from 10:00 a.m. to 8:00 p.m. local time. Onsite raids feature Batik Shirt Pikachu, Arcanine, Exeggutor, and Gyarados. Normal Lures attract Flying Pikachu with special balloons, Butterfree, Pidgeotto, Vileplume, Meowth, Victreebel, Ponyta, Slowpoke, Gengar, Krabby, and Starmie."
     }
   ],
-  "updated_at": "2026-11-30T12:01:36.919Z"
+  "updated_at": "2026-11-30T21:06:47.035Z"
 }
