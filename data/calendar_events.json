@@ -8332,7 +8332,7 @@
       ]
     },
     {
-      "name": "December 2026 Hatch Day",
+      "name": "Chingling Hatch Day",
       "identifier": "hatch-day-2026-12-26",
       "type": "hatch-day",
       "start": "2026-12-26",
@@ -8343,9 +8343,39 @@
       "sources": [
         {
           "url": "https://pokemongo.com/news/save-the-date-s25"
+        },
+        {
+          "url": "https://pokemongo.com/news/chingling-hatch-day-2026"
         }
       ],
-      "notes": "Featured Pokémon, event hours, and bonuses to be announced."
+      "notes": "December 26, 11:00 a.m.–5:00 p.m. local time. Chingling hatches more frequently from 2 km Eggs, with increased Shiny odds. Free Timed Research awards an Incubator and XP. Optional US$1.99 paid Timed Research grants quarter Hatch Distance and rewards including a Star Piece and two Super Incubators for earning Stardust and exploring 1 km. Both research tracks expire at 5:00 p.m. Hatch Distance and Hatch Candy bonuses do not stack with other event or GO Pass bonuses. The Web Store ticket box includes a Lucky Egg.",
+      "bonuses": [
+        {
+          "type": "candy",
+          "action": "hatch",
+          "multiplier": 2,
+          "requirement": "Does not stack with other event or GO Pass bonuses"
+        },
+        {
+          "type": "hatch-distance",
+          "multiplier": 0.5,
+          "requirement": "Does not stack with other event or GO Pass bonuses"
+        },
+        {
+          "type": "shiny-chance",
+          "label": "Increased chance of hatching Shiny Chingling"
+        },
+        {
+          "type": "egg-chance",
+          "label": "Increased chance of receiving 2 km Eggs from spinning PokéStops"
+        },
+        {
+          "type": "hatch-distance",
+          "multiplier": 0.25,
+          "paid": true,
+          "requirement": "US$1.99 event ticket; does not stack with other event or GO Pass bonuses"
+        }
+      ]
     },
     {
       "name": "January 2027 Super Mega Raid Day",
@@ -9327,5 +9357,5 @@
       "notes": "December 22 at 10:00 a.m.–December 28 at 8:00 p.m. local time. Free rewards include themed encounters, a Premium Battle Pass, Golden Razz Berries, and Glalie Mega Energy. Deluxe costs US$4.99, or US$6.99 with six extra ranks, and includes an event-themed avatar item, additional encounters, Mega Energy, and Premium Battle Passes. Additional pass tasks begin December 25 at 10:00 a.m.; the daily GO Points cap is removed from December 26 at midnight until the event ends. Claim unlocked rewards by December 30 at 8:00 p.m. local time."
     }
   ],
-  "updated_at": "2026-12-03T02:36:46.350Z"
+  "updated_at": "2026-12-03T22:03:37.625Z"
 }
