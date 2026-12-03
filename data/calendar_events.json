@@ -9123,7 +9123,209 @@
         }
       ],
       "notes": "Daily from 10:00 a.m. to 8:00 p.m. local time. Onsite raids feature Batik Shirt Pikachu, Arcanine, Exeggutor, and Gyarados. Normal Lures attract Flying Pikachu with special balloons, Butterfree, Pidgeotto, Vileplume, Meowth, Victreebel, Ponyta, Slowpoke, Gengar, Krabby, and Starmie."
+    },
+    {
+      "name": "Winter Holiday",
+      "identifier": "winter-holiday-2026",
+      "type": "event",
+      "start": "2026-12-22",
+      "end": "2026-12-28",
+      "availability": {
+        "type": "global"
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Tangela",
+          "costume": "Holiday Attire",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true,
+              "requirement": "Costume debut; rare wild encounter"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tangrowth",
+          "costume": "Holiday Attire",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "Three-star raids; costume debut"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Wooper",
+          "form": "Paldean",
+          "costume": "Holiday Attire",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true,
+              "requirement": "Costume debut; rare wild encounter"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Clodsire",
+          "costume": "Holiday Attire",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "Three-star raids; costume debut"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Rolycoly",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "One-star raids; Shiny debut"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Delibird",
+          "costume": "Holiday Ribbon",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Dedenne",
+          "costume": "Holiday Attire",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "One-star raids"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Wooloo",
+          "costume": "Holiday Attire",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "One-star raids"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Sudowoodo",
+          "costume": "Holiday Attire",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "Three-star raids"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Charjabug",
+          "costume": "Holiday Attire",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "Three-star raids"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/winter-holiday-2026"
+        }
+      ],
+      "notes": "December 22 at 10:00 a.m.–December 28 at 8:00 p.m. local time. Holiday Attire Tangela, Tangrowth, Paldean Wooper, and Clodsire debut alongside Shiny Rolycoly. Mega Glalie gains Super Max Level and the additional Charged Attack Ice Beam+ while Mega Evolved. Wild encounters also include Vanillite and Cryogonal. Field Research rewards include Swinub, Cetoddle, and Glalie Mega Energy. The Tangrowth Sweater and Stunfisk Cardigan debut in the shop and remain available after the event."
+    },
+    {
+      "name": "GO Pass: Winter Holiday",
+      "identifier": "go-pass-winter-holiday-2026",
+      "type": "go-pass",
+      "start": "2026-12-22",
+      "end": "2026-12-28",
+      "availability": {
+        "type": "global"
+      },
+      "obtainable": [
+        {
+          "type": "avatar",
+          "name": "Winter Holiday Event Avatar Item",
+          "methods": [
+            {
+              "method": "go-pass",
+              "paid": true,
+              "requirement": "GO Pass Deluxe: Winter Holiday reward"
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "hatch-distance",
+          "multiplier": 0.5,
+          "requirement": "Rank 1 milestone; Eggs placed in Incubators during the event"
+        },
+        {
+          "type": "stardust",
+          "action": "open-gift",
+          "multiplier": 2,
+          "paid": true,
+          "requirement": "GO Pass Deluxe Rank 1 milestone"
+        },
+        {
+          "type": "xp",
+          "action": "raid",
+          "multiplier": 1.5,
+          "requirement": "Rank 20 milestone"
+        },
+        {
+          "type": "raid-passes",
+          "amount": 1,
+          "paid": true,
+          "label": "One additional free Raid Pass per day from Gym spins",
+          "requirement": "GO Pass Deluxe Rank 20 milestone"
+        },
+        {
+          "type": "go-points-limit",
+          "label": "No daily GO Points limit",
+          "requirement": "December 26 at midnight–December 28 at 8:00 p.m. local time"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/winter-holiday-2026"
+        }
+      ],
+      "notes": "December 22 at 10:00 a.m.–December 28 at 8:00 p.m. local time. Free rewards include themed encounters, a Premium Battle Pass, Golden Razz Berries, and Glalie Mega Energy. Deluxe costs US$4.99, or US$6.99 with six extra ranks, and includes an event-themed avatar item, additional encounters, Mega Energy, and Premium Battle Passes. Additional pass tasks begin December 25 at 10:00 a.m.; the daily GO Points cap is removed from December 26 at midnight until the event ends. Claim unlocked rewards by December 30 at 8:00 p.m. local time."
     }
   ],
-  "updated_at": "2026-11-30T21:43:16.528Z"
+  "updated_at": "2026-12-03T02:36:46.350Z"
 }
