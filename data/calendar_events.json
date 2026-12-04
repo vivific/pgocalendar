@@ -9402,7 +9402,47 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Summer Splash (Select Countries)",
+      "identifier": "summer-splash-2026",
+      "type": "timed-research",
+      "start": "2026-12-07",
+      "end": "2027-01-31",
+      "availability": {
+        "type": "regional",
+        "regions": [
+          "Argentina",
+          "Australia",
+          "Bolivia",
+          "Brazil",
+          "Chile",
+          "New Zealand",
+          "Paraguay",
+          "Peru",
+          "Uruguay"
+        ]
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Squirtle",
+          "costume": "Party Hat",
+          "methods": [
+            {
+              "method": "timed-research",
+              "requirement": "Complete the free Summer Splash branching Timed Research."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026"
+        }
+      ],
+      "notes": "December 7 at 10:00 a.m.–January 31 at 8:00 p.m. local time. Free branching Timed Research features Psyduck, Marill, and other Water-type Pokémon, with Party Hat Squirtle encounters, XP, and Stardust among the rewards. Complete each preceding stage to unlock the next: First Splash on December 21, Second Splash on January 4, and Third Splash on January 18, all at 10:00 a.m. local time. Complete the research and claim all rewards by January 31 at 8:00 p.m."
     }
   ],
-  "updated_at": "2026-12-04T02:16:37.447Z"
+  "updated_at": "2026-12-04T20:10:15.042Z"
 }
