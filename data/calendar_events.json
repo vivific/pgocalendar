@@ -9355,7 +9355,54 @@
         }
       ],
       "notes": "December 22 at 10:00 a.m.–December 28 at 8:00 p.m. local time. Free rewards include themed encounters, a Premium Battle Pass, Golden Razz Berries, and Glalie Mega Energy. Deluxe costs US$4.99, or US$6.99 with six extra ranks, and includes an event-themed avatar item, additional encounters, Mega Energy, and Premium Battle Passes. Additional pass tasks begin December 25 at 10:00 a.m.; the daily GO Points cap is removed from December 26 at midnight until the event ends. Claim unlocked rewards by December 30 at 8:00 p.m. local time."
+    },
+    {
+      "name": "Pokémon GO Lab. (Japan)",
+      "identifier": "pokemon-go-lab-assistant-pikachu-2026",
+      "type": "event",
+      "start": "2026-10-07",
+      "end": null,
+      "availability": {
+        "type": "onsite",
+        "locations": [
+          "Pokémon GO Lab., Pokémon Center MEGA TOKYO, Sunshine City, Ikebukuro, Toshima, Tokyo, Japan"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://shop.pokemon.co.jp/ja/shop/common/events/202610/000604.html"
+        },
+        {
+          "url": "https://pokemongo.com/news/assistant_pikachu"
+        },
+        {
+          "url": "https://tomchun.tw/tomchun/2026/10/07/pokemon-go-lab-tokyo-japan-task/"
+        }
+      ],
+      "notes": "Challenge Professor Willow's assistant Pikachu in a one-star raid at the Pokémon GO Lab. Gym once per day. Visit the Lab and open Pokémon GO to receive free Timed Research once per Trainer, with a guaranteed Pokémon GO Lab. Location Background encounter. Raid catches may also have the background. Check the in-game research deadline. GO Snapshot surprises feature Bulbasaur, Charmander, and Squirtle.",
+      "subtype": "local-raid",
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Professor Willow's Assistant",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "background": true,
+              "requirement": "One-star raid at the Pokémon GO Lab. Gym, once per day; chance of a Location Background."
+            },
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "background": true,
+              "requirement": "Visit Pokémon GO Lab. and open Pokémon GO; once per Trainer, guaranteed Location Background."
+            }
+          ]
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-03T22:03:37.625Z"
+  "updated_at": "2026-12-04T02:16:37.447Z"
 }
