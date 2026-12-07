@@ -9442,7 +9442,297 @@
         }
       ],
       "notes": "December 7 at 10:00 a.m.–January 31 at 8:00 p.m. local time. Free branching Timed Research features Psyduck, Marill, and other Water-type Pokémon, with Party Hat Squirtle encounters, XP, and Stardust among the rewards. Complete each preceding stage to unlock the next: First Splash on December 21, Second Splash on January 4, and Third Splash on January 18, all at 10:00 a.m. local time. Complete the research and claim all rewards by January 31 at 8:00 p.m."
+    },
+    {
+      "name": "New Year's 2027",
+      "identifier": "new-years-2027",
+      "type": "event",
+      "start": "2026-12-29",
+      "end": "2027-01-04",
+      "availability": {
+        "type": "global"
+      },
+      "obtainable": [
+        {
+          "type": "avatar",
+          "name": "New Year's 2027 Suit Top",
+          "methods": [
+            {
+              "method": "shop",
+              "requirement": "Free in the in-game shop during the event."
+            }
+          ]
+        },
+        {
+          "type": "avatar",
+          "name": "New Year's 2027 Jacket Top",
+          "methods": [
+            {
+              "method": "shop",
+              "requirement": "Free in the in-game shop during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Party Top Hat",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "One-star raids."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Jigglypuff",
+          "costume": "Ribbon",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "One-star raids."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Hoothoot",
+          "costume": "New Year's Outfit",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "One-star raids."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pichu",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Cleffa",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Igglybuff",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Togepi",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tyrogue",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Smoochum",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Elekid",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Magby",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Azurill",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Wynaut",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Budew",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Chingling",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Bonsly",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Happiny",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Munchlax",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Riolu",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Mantyke",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Toxel",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "2 km Eggs obtained during the event."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Mr. Mime",
+          "form": "Galarian",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Choose the Curveball path of the branching Timed Research."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "shiny-chance",
+          "label": "Increased Shiny Abra, Aipom, and Popplio chances in Field Research and Timed Research."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/new-years-2027"
+        }
+      ],
+      "notes": "December 29 at 10:00 a.m.–January 4 at 8:00 p.m. local time. Event 2 km Eggs feature 18 Shiny-eligible baby Pokémon. One-star raids feature costumed Pikachu, Jigglypuff, and Hoothoot. Choose a Timed Research path: Curveballs (Abra and Galarian Mr. Mime), PokéStop spins (Aipom and Gardevoir), or Berries (Mamoswine and Popplio). Complete the research by January 4 at 8:00 p.m. Field Research awards 2,027 Stardust or encounters with Abra, Aipom, or Popplio. Two New Year's avatar tops are free in the shop. Starting December 29 at 10:00 a.m. PST, the guaranteed Lucky Trade limit increases from 45 to 55, with Pokémon stored since 2021 or earlier eligible until the limit is reached."
     }
   ],
-  "updated_at": "2026-12-04T20:10:15.042Z"
+  "updated_at": "2026-12-07T18:07:48.841Z"
 }
