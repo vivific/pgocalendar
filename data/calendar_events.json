@@ -9732,7 +9732,78 @@
         }
       ],
       "notes": "December 29 at 10:00 a.m.–January 4 at 8:00 p.m. local time. Event 2 km Eggs feature 18 Shiny-eligible baby Pokémon. One-star raids feature costumed Pikachu, Jigglypuff, and Hoothoot. Choose a Timed Research path: Curveballs (Abra and Galarian Mr. Mime), PokéStop spins (Aipom and Gardevoir), or Berries (Mamoswine and Popplio). Complete the research by January 4 at 8:00 p.m. Field Research awards 2,027 Stardust or encounters with Abra, Aipom, or Popplio. Two New Year's avatar tops are free in the shop. Starting December 29 at 10:00 a.m. PST, the guaranteed Lucky Trade limit increases from 45 to 55, with Pokémon stored since 2021 or earlier eligible until the limit is reached."
+    },
+    {
+      "name": "Pokémon Fossil Museum Gwangju (South Korea)",
+      "identifier": "pokemon-fossil-museum-gwangju-2026",
+      "type": "collaboration",
+      "start": "2026-12-18",
+      "end": "2027-08-31",
+      "availability": {
+        "type": "onsite",
+        "locations": [
+          "Gwangju National Science Museum, Gwangju, South Korea"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pokemongo.com/ko/news/ko-fossil-museum"
+        }
+      ],
+      "notes": "Daily from 9:00 a.m. to 6:00 p.m. Korean time. Excavator Pikachu appears in one-star raids (once per Gym per day), Field Research, and free Timed Research. Event raids cannot be joined remotely. Fossil Pokémon appear more frequently in the wild. Timed Research awards 100 Aerodactyl Mega Energy, Excavator Pikachu and other rewards; complete and claim by September 30, 2027 at 8:00 p.m. Korean time. The Collection Challenge awards Aerodactyl and 100 Aerodactyl Mega Energy. GO Snapshot encounters feature Tyrunt before 1:30 p.m. and Amaura from 1:30 p.m. onward, up to five encounters daily. Event stickers are available from PokéStop and Gym spins and Gifts. The museum exhibition opens December 19.",
+      "subtype": "local-raid",
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Excavator",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "Onsite one-star raids; once per Gym per day."
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            },
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Free onsite Timed Research; complete and claim by September 30, 2027 at 8:00 p.m. Korean time."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Aerodactyl",
+          "form": "Mega",
+          "methods": [
+            {
+              "method": "mega-raid",
+              "shiny": true,
+              "requirement": "Onsite Mega Raids."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "lure-duration",
+          "duration_minutes": 180
+        },
+        {
+          "type": "raid-frequency",
+          "label": "More frequent Mega Aerodactyl raids"
+        },
+        {
+          "type": "snapshot",
+          "amount": 5,
+          "label": "Up to five daily GO Snapshot encounters",
+          "requirement": "Tyrunt 9:00 a.m.–1:30 p.m.; Amaura 1:30–6:00 p.m. Korean time."
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-07T18:07:48.841Z"
+  "updated_at": "2026-12-11T04:18:52.928Z"
 }
