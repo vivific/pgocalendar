@@ -8061,7 +8061,7 @@
       ]
     },
     {
-      "name": "January 2027 Community Day Classic",
+      "name": "January 2027 Community Day Classic: Treecko",
       "identifier": "community-day-classic-2027-01-02",
       "type": "community-day-classic",
       "start": "2027-01-02",
@@ -8072,9 +8072,89 @@
       "sources": [
         {
           "url": "https://pokemongo.com/news/save-the-date-s25"
+        },
+        {
+          "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027"
         }
       ],
-      "notes": "Featured Pokémon, event hours, and bonuses to be announced."
+      "notes": "January 2, 2:00–5:00 p.m. local time. Evolve Grovyle by 9:00 p.m. for Sceptile with Frenzy Plant. Regular Lures attract Treecko with boosted Shiny odds and possible Special Backgrounds until 9:00 p.m. Field Research can also award Special Background Treecko. Optional US$1.99 Special Research includes three guaranteed Special Background Treecko encounters, a Premium Battle Pass, and a Rare Candy XL. Community Ambassador check-in Timed Research offers additional Special Background encounters. The Web Store ticket box includes five Ultra Balls.",
+      "obtainable": [
+        {
+          "type": "move",
+          "pokemon": "Sceptile",
+          "methods": [
+            {
+              "method": "evolution",
+              "exclusive_move": "Frenzy Plant",
+              "requirement": "Evolve Grovyle on January 2, 2:00–9:00 p.m. local time."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Treecko",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true,
+              "background": true,
+              "requirement": "January 2, 2:00–5:00 p.m. local time."
+            },
+            {
+              "method": "lure",
+              "shiny": true,
+              "background": true,
+              "requirement": "Regular Lures, January 2, 2:00–9:00 p.m. local time."
+            },
+            {
+              "method": "field-research",
+              "shiny": true,
+              "background": true
+            },
+            {
+              "method": "special-research",
+              "shiny": true,
+              "background": true,
+              "paid": true,
+              "requirement": "US$1.99 Special Research; three guaranteed Special Background encounters."
+            },
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "background": true,
+              "requirement": "Check in at a Community Ambassador meetup."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "xp",
+          "action": "catch",
+          "multiplier": 3,
+          "requirement": "January 2, 2:00–5:00 p.m. local time"
+        },
+        {
+          "type": "incense-duration",
+          "duration_minutes": 180,
+          "requirement": "Non-Daily Adventure Incense activated during the 2:00–5:00 p.m. event"
+        },
+        {
+          "type": "snapshot",
+          "label": "Snapshot surprise encounters",
+          "requirement": "January 2, 2:00–5:00 p.m. local time"
+        },
+        {
+          "type": "lure-duration",
+          "duration_minutes": 60,
+          "requirement": "January 2, 2:00–9:00 p.m. local time"
+        },
+        {
+          "type": "lure-encounter",
+          "label": "High chance of Treecko from regular Lure Modules, with increased Shiny odds and possible Special Backgrounds",
+          "requirement": "January 2, 2:00–9:00 p.m. local time"
+        }
+      ]
     },
     {
       "name": "January 2027 Community Day",
@@ -9805,5 +9885,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-11T04:18:52.928Z"
+  "updated_at": "2026-12-15T05:31:42.036Z"
 }
