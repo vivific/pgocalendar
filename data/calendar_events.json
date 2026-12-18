@@ -8157,7 +8157,7 @@
       ]
     },
     {
-      "name": "January 2027 Community Day",
+      "name": "January 2027 Community Day: Charcadet",
       "identifier": "community-day-2027-01-16",
       "type": "community-day",
       "start": "2027-01-16",
@@ -8168,9 +8168,128 @@
       "sources": [
         {
           "url": "https://pokemongo.com/news/save-the-date-s25"
+        },
+        {
+          "url": "https://pokemongo.com/news/communityday-january-2027-charcadet"
         }
       ],
-      "notes": "Featured Pokémon, event hours, and bonuses to be announced."
+      "notes": "January 16, 2:00–5:00 p.m. local time. Evolve Charcadet by 9:00 p.m. for Armarouge with Armor Cannon or Ceruledge with Bitter Blade. During the reduced evolution requirement window, defeat three Psychic-type or Ghost-type Pokémon respectively with Charcadet as your buddy. Regular Lures attract Charcadet with boosted Shiny odds and possible Special Backgrounds until 9:00 p.m.; reduced trade costs and two Special Trades also last until then. US$1.99 Special Research includes three guaranteed Special Background encounters, a Premium Battle Pass, and Rare Candy XL. Field Research and Community Ambassador check-in research can also award Special Background Charcadet.",
+      "obtainable": [
+        {
+          "type": "move",
+          "pokemon": "Armarouge",
+          "methods": [
+            {
+              "method": "evolution",
+              "exclusive_move": "Armor Cannon",
+              "requirement": "Evolve Charcadet after defeating 3 Psychic-type Pokémon with Charcadet as your buddy; January 16, 2:00–9:00 p.m. local time."
+            }
+          ]
+        },
+        {
+          "type": "move",
+          "pokemon": "Ceruledge",
+          "methods": [
+            {
+              "method": "evolution",
+              "exclusive_move": "Bitter Blade",
+              "requirement": "Evolve Charcadet after defeating 3 Ghost-type Pokémon with Charcadet as your buddy; January 16, 2:00–9:00 p.m. local time."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Charcadet",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true,
+              "background": true,
+              "requirement": "January 16, 2:00–5:00 p.m. local time"
+            },
+            {
+              "method": "lure",
+              "shiny": true,
+              "background": true,
+              "requirement": "Regular Lures; January 16, 2:00–9:00 p.m. local time"
+            },
+            {
+              "method": "field-research",
+              "shiny": true,
+              "background": true
+            },
+            {
+              "method": "special-research",
+              "shiny": true,
+              "background": true,
+              "paid": true,
+              "requirement": "US$1.99 Special Research; three guaranteed Special Background encounters."
+            },
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "background": true,
+              "requirement": "Community Ambassador meetup check-in."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "stardust",
+          "action": "catch",
+          "multiplier": 3,
+          "requirement": "January 16, 2:00–5:00 p.m. local time"
+        },
+        {
+          "type": "candy",
+          "action": "catch",
+          "multiplier": 2,
+          "requirement": "January 16, 2:00–5:00 p.m. local time"
+        },
+        {
+          "type": "candy-xl-chance",
+          "action": "catch",
+          "multiplier": 2,
+          "requirement": "Trainer level 31+; January 16, 2:00–5:00 p.m. local time"
+        },
+        {
+          "type": "incense-duration",
+          "duration_minutes": 180,
+          "requirement": "Non-Daily Adventure Incense activated during the event"
+        },
+        {
+          "type": "snapshot",
+          "label": "Snapshot surprise encounters",
+          "requirement": "January 16, 2:00–5:00 p.m. local time"
+        },
+        {
+          "type": "lure-duration",
+          "duration_minutes": 60,
+          "requirement": "January 16, 2:00–9:00 p.m. local time"
+        },
+        {
+          "type": "special-trade",
+          "amount": 2,
+          "label": "Up to two Special Trades for the day",
+          "requirement": "January 16, 2:00–9:00 p.m. local time"
+        },
+        {
+          "type": "trade-stardust-cost",
+          "multiplier": 0.5,
+          "requirement": "January 16, 2:00–9:00 p.m. local time"
+        },
+        {
+          "type": "evolution-requirement",
+          "label": "Defeat 3 Psychic-type Pokémon for Armarouge or 3 Ghost-type Pokémon for Ceruledge with Charcadet as your buddy",
+          "requirement": "January 16, 2:00–9:00 p.m. local time"
+        },
+        {
+          "type": "lure-encounter",
+          "label": "Increased Charcadet encounters from regular Lures, with boosted Shiny odds and possible Special Backgrounds",
+          "requirement": "January 16, 2:00–9:00 p.m. local time"
+        }
+      ]
     },
     {
       "name": "February 2027 Community Day",
@@ -8458,7 +8577,7 @@
       ]
     },
     {
-      "name": "January 2027 Super Mega Raid Day",
+      "name": "Froslass Super Mega Raid Day",
       "identifier": "super-mega-raid-day-2027-01-09",
       "type": "raid-day",
       "start": "2027-01-09",
@@ -8469,9 +8588,76 @@
       "sources": [
         {
           "url": "https://pokemongo.com/news/save-the-date-s25"
+        },
+        {
+          "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027"
         }
       ],
-      "notes": "Featured Pokémon, event hours, and bonuses to be announced."
+      "notes": "January 9, 2:00–5:00 p.m. local time. Mega Froslass debuts in Super Mega Raids, with Mega Level 1 unlocked on catches. Mega Froslass can reach Super Max Level and use the additional Charged Attack Ice-type Weather Ball+ while Mega Evolved. Free Timed Research awards a Premium Battle Pass and Houndoom encounter. The raid-completion Global Challenge runs January 8 at 5:00 p.m.–January 9 at 8:00 p.m. PST, unlocking potential boosts for January 11–24. Optional US$4.99 ticket bonuses apply during the three-hour event.",
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Froslass",
+          "form": "Mega",
+          "methods": [
+            {
+              "method": "mega-raid",
+              "shiny": true,
+              "requirement": "Super Mega Raids; caught Froslass have Mega Level 1 unlocked."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "remote-raid-limit",
+          "amount": 20,
+          "label": "Daily Remote Raid limit increased to 20",
+          "requirement": "January 8 at 4:00 p.m.–January 9 at 8:00 p.m. PST"
+        },
+        {
+          "type": "raid-passes",
+          "amount": 6,
+          "label": "Up to six free Raid Passes from Gym spins"
+        },
+        {
+          "type": "mega-level",
+          "label": "Froslass caught from Super Mega Raids start at Mega Level 1"
+        },
+        {
+          "type": "shiny-chance",
+          "action": "super-mega-raid",
+          "label": "Increased chance of Shiny Froslass"
+        },
+        {
+          "type": "raid-passes",
+          "amount": 14,
+          "label": "Up to 14 Raid Passes from Gym spins",
+          "paid": true,
+          "requirement": "US$4.99 event ticket; January 9, 2:00–5:00 p.m. local time"
+        },
+        {
+          "type": "rare-candy-xl",
+          "action": "raid",
+          "label": "Increased chance of Rare Candy XL from raids",
+          "paid": true,
+          "requirement": "US$4.99 event ticket; January 9, 2:00–5:00 p.m. local time"
+        },
+        {
+          "type": "xp",
+          "action": "super-mega-raid",
+          "amount": 5000,
+          "paid": true,
+          "requirement": "US$4.99 event ticket; January 9, 2:00–5:00 p.m. local time"
+        },
+        {
+          "type": "stardust",
+          "action": "super-mega-raid",
+          "amount": 5000,
+          "paid": true,
+          "requirement": "US$4.99 event ticket; January 9, 2:00–5:00 p.m. local time"
+        }
+      ]
     },
     {
       "name": "January 2027 Max Battle Day",
@@ -9883,7 +10069,224 @@
           "requirement": "Tyrunt 9:00 a.m.–1:30 p.m.; Amaura 1:30–6:00 p.m. Korean time."
         }
       ]
+    },
+    {
+      "name": "Winter Marathon: Warming Up",
+      "identifier": "winter-marathon-warming-up-2027",
+      "type": "event",
+      "start": "2027-01-05",
+      "end": "2027-01-11",
+      "availability": {
+        "type": "global"
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Clobbopus",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "5 km Eggs; Shiny debut."
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Marathon Visor",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Free event Timed Research; claim by January 11 at 8:00 p.m. local time."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "shiny-chance",
+          "label": "Increased Shiny Machop and Scraggy chances"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/winter-marathon-warming-up-2027"
+        }
+      ],
+      "notes": "January 5 at 10:00 a.m.–January 11 at 8:00 p.m. local time. Shiny Clobbopus debuts in 5 km Eggs and Field Research. Event Eggs also feature Galarian Farfetch’d, Tyrogue, and Riolu. Free Timed Research awards Marathon Visor Pikachu, 12,600 XP, 12,600 Stardust, 20 Rare Candy, and 10 Rare Candy XL; claim by January 11 at 8:00 p.m. From January 8 at 10:00 a.m., additional Field Research offers Medicham and Lopunny Mega Energy or Clobbopus encounters."
+    },
+    {
+      "name": "GO Pass: Winter Marathon",
+      "identifier": "go-pass-winter-marathon-2027",
+      "type": "go-pass",
+      "start": "2027-01-05",
+      "end": "2027-01-11",
+      "availability": {
+        "type": "global"
+      },
+      "bonuses": [
+        {
+          "type": "xp",
+          "action": "spin-pokestop",
+          "multiplier": 2,
+          "requirement": "Rank 10 milestone"
+        },
+        {
+          "type": "xp",
+          "action": "spin-pokestop",
+          "multiplier": 3,
+          "paid": true,
+          "requirement": "GO Pass Deluxe Rank 10 milestone; replaces free 2×"
+        },
+        {
+          "type": "hatch-distance",
+          "multiplier": 0.5,
+          "requirement": "Rank 20 milestone; Eggs placed in Incubators during the event"
+        },
+        {
+          "type": "hatch-distance",
+          "multiplier": 0.25,
+          "paid": true,
+          "requirement": "GO Pass Deluxe Rank 20 milestone; replaces free half distance"
+        },
+        {
+          "type": "go-points-limit",
+          "label": "No daily GO Points limit",
+          "requirement": "January 9 at 10:00 a.m.–January 11 at 8:00 p.m. local time"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/winter-marathon-warming-up-2027"
+        }
+      ],
+      "notes": "January 5 at 10:00 a.m.–January 11 at 8:00 p.m. local time. Free rewards include themed encounters, Rare Candy, and items. Deluxe costs US$4.99, or US$6.99 with six extra ranks, and includes additional encounters, Incubators, Super Incubators, and Rare Candy XL. Earn unlimited GO Points from January 9 at 10:00 a.m. until the event ends. Claim unlocked rewards by January 13 at 8:00 p.m."
+    },
+    {
+      "name": "Mega Froslass Global Challenge Rewards",
+      "identifier": "mega-froslass-global-challenge-rewards-2027",
+      "type": "event",
+      "start": "2027-01-11",
+      "end": "2027-01-24",
+      "availability": {
+        "type": "global"
+      },
+      "bonuses": [
+        {
+          "type": "move-power",
+          "label": "Ice-type Weather Ball+ power boost for Mega Froslass at Mega Level 1 or higher (excludes GO Battle League)",
+          "requirement": "January 11 at noon PST–January 24 at noon PST; strength depends on completed challenge tiers"
+        },
+        {
+          "type": "mega-cp",
+          "label": "CP boost for Mega Froslass at Super Max Level",
+          "requirement": "January 11 at noon PST–January 24 at noon PST; strength depends on completed challenge tiers"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027"
+        }
+      ],
+      "notes": "Conditional rewards from the January 8–9 raid-completion Global Challenge. Boosts apply January 11 at noon PST–January 24 at noon PST; strength depends on completed challenge tiers."
+    },
+    {
+      "name": "Gigantamax Inteleon Special Max Battle Event",
+      "identifier": "gigantamax-inteleon-special-max-battle-event-2027",
+      "type": "max-battle-day",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "availability": {
+        "type": "regional",
+        "regions": [
+          "GMT+8 to GMT+14 time zones"
+        ]
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Inteleon",
+          "form": "Gigantamax",
+          "methods": [
+            {
+              "method": "max-battle",
+              "shiny": true,
+              "requirement": "Six-star Max Battles in GMT+8 to GMT+14 time zones; January 17, 2:00–5:00 p.m. local time."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "max-particle-limit",
+          "amount": 1600,
+          "label": "Daily Max Particle collection limit: 1,600"
+        },
+        {
+          "type": "power-spot",
+          "label": "Gigantamax Battles at every Power Spot"
+        },
+        {
+          "type": "power-spot-refresh",
+          "label": "Faster Power Spot refreshes"
+        },
+        {
+          "type": "power-spot-count",
+          "label": "More active Power Spots"
+        },
+        {
+          "type": "max-particles",
+          "action": "power-spot",
+          "multiplier": 8
+        },
+        {
+          "type": "special-trade",
+          "amount": 3,
+          "label": "Up to three Special Trades for the day"
+        },
+        {
+          "type": "remote-raid-limit",
+          "amount": 20,
+          "label": "Daily Remote Raid limit increased to 20",
+          "requirement": "January 16 at 4:00 p.m.–January 17 at 1:00 a.m. PST"
+        },
+        {
+          "type": "max-particles",
+          "action": "explore",
+          "multiplier": 2,
+          "requirement": "January 17, midnight–5:00 p.m. local time; collect available Max Particles in Nearby first"
+        },
+        {
+          "type": "adventuring-distance",
+          "action": "max-particles",
+          "multiplier": 0.25,
+          "label": "Quarter walking distance for Max Particles",
+          "requirement": "January 17, midnight–5:00 p.m. local time; collect available Max Particles in Nearby first"
+        },
+        {
+          "type": "xp",
+          "action": "max-battle",
+          "multiplier": 2,
+          "paid": true,
+          "requirement": "Previously purchased December 5 event ticket in affected regions; January 17, 2:00–5:00 p.m. local time"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/gmax-inteleon-returns"
+        },
+        {
+          "url": "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026"
+        }
+      ],
+      "notes": "January 17, 2:00–5:00 p.m. local time in GMT+8 to GMT+14 time zones. Makeup event for the December 5 Gigantamax Inteleon Max Battle Day. Walking bonuses start at midnight; collect available Max Particles in Nearby first. Original ticket holders in affected regions automatically receive the same bonuses and Timed Research for a Max Mushroom, 25,000 XP, and 6,400 Max Particles. No new tickets are sold."
     }
   ],
-  "updated_at": "2026-12-15T05:31:42.036Z"
+  "updated_at": "2026-12-18T18:44:36.271Z"
 }
