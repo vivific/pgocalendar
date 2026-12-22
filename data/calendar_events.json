@@ -10286,7 +10286,182 @@
         }
       ],
       "notes": "January 17, 2:00–5:00 p.m. local time in GMT+8 to GMT+14 time zones. Makeup event for the December 5 Gigantamax Inteleon Max Battle Day. Walking bonuses start at midnight; collect available Max Particles in Nearby first. Original ticket holders in affected regions automatically receive the same bonuses and Timed Research for a Max Mushroom, 25,000 XP, and 6,400 Max Particles. No new tickets are sold."
+    },
+    {
+      "name": "Gone Fishing",
+      "identifier": "gone-fishing-2027",
+      "type": "event",
+      "start": "2027-01-19",
+      "end": "2027-01-25",
+      "availability": {
+        "type": "global"
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Wishiwashi",
+          "methods": [
+            {
+              "method": "party-play",
+              "requirement": "Pokémon GO debut; Party Play encounters"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tatsugiri",
+          "form": "Curly",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "One-star raids in Europe, Middle East and Africa; Shiny debut"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tatsugiri",
+          "form": "Droopy",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "One-star raids in the Americas; Shiny debut"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tatsugiri",
+          "form": "Stretchy",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "One-star raids in Asia-Pacific; Shiny debut"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pyukumuku",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "Three-star raids"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Dondozo",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "requirement": "Three-star raids"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Gyarados",
+          "methods": [
+            {
+              "method": "lure",
+              "shiny": true,
+              "requirement": "Rare encounter from Rainy Lure Modules"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Lapras",
+          "methods": [
+            {
+              "method": "lure",
+              "shiny": true,
+              "requirement": "Rainy Lure Modules"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Wailord",
+          "methods": [
+            {
+              "method": "lure",
+              "shiny": true,
+              "requirement": "Rare Rainy Lure encounter from January 22 at 10:00 a.m. local time"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/gone-fishing-2027"
+        }
+      ],
+      "notes": "January 19 at 10:00 a.m.–January 25 at 8:00 p.m. local time. Wishiwashi debuts in Party Play; its form changes with remaining HP in Trainer Battles. Rainy Lures have an exclusive event pool including Slowpoke, Shellder, Staryu, Magikarp, Gyarados, Lapras, Feraligatr, Sharpedo, Wailmer, Dewpider and Arrokuda. From January 22 at 10:00 a.m. the pool expands to Starmie, Mantine, Wailord, both Frillish forms and Mareanie. Event Field Research awards themed encounters and Slowbro Mega Energy."
+    },
+    {
+      "name": "GO Pass: Gone Fishing",
+      "identifier": "go-pass-gone-fishing-2027",
+      "type": "go-pass",
+      "start": "2027-01-19",
+      "end": "2027-01-25",
+      "availability": {
+        "type": "global"
+      },
+      "obtainable": [
+        {
+          "type": "avatar",
+          "name": "Gone Fishing Event Pose",
+          "methods": [
+            {
+              "method": "go-pass",
+              "paid": true,
+              "requirement": "GO Pass Deluxe reward; official pose name not announced"
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "lure-duration",
+          "multiplier": 2,
+          "label": "2× Rainy Lure Module duration",
+          "requirement": "Rank 1 milestone; Rainy Lures activated during the event"
+        },
+        {
+          "type": "xp",
+          "action": "raid",
+          "multiplier": 2,
+          "paid": true,
+          "requirement": "GO Pass Deluxe Rank 1 milestone"
+        },
+        {
+          "type": "xp",
+          "action": "nice-throw-or-better-catch",
+          "multiplier": 2,
+          "label": "2× XP for Nice Throws or better",
+          "requirement": "Rank 20 milestone"
+        },
+        {
+          "type": "go-points-limit",
+          "label": "No daily GO Points limit",
+          "requirement": "January 23 at 10:00 a.m.–January 25 at 8:00 p.m. local time"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/gone-fishing-2027"
+        }
+      ],
+      "notes": "January 19 at 10:00 a.m.–January 25 at 8:00 p.m. local time. Free rewards include themed encounters, a Rainy Lure Module, Premium Battle Pass and Golden Razz Berries. Deluxe costs US$4.99, or US$6.99 with six extra ranks, and includes extra encounters, an avatar pose and items. Claim unlocked rewards by January 27 at 8:00 p.m. local time."
     }
   ],
-  "updated_at": "2026-12-18T18:44:36.271Z"
+  "updated_at": "2026-12-22T01:21:16.018Z"
 }
