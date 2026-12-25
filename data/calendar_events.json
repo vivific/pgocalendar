@@ -566,9 +566,12 @@
       "sources": [
         {
           "url": "https://pokemongo.com/en/news/event-apac-stamp-rally-2026"
+        },
+        {
+          "url": "https://pokemongo.com/news/event-manila-30th-anniversary-2027"
         }
       ],
-      "notes": "Collect stamps in Kuala Lumpur, Taipei, Singapore, and Manila. Bangkok stamp locations have not yet been announced.",
+      "notes": "Collect stamps in Kuala Lumpur, Taipei, Singapore, and Manila. Bangkok stamp locations have not yet been announced. The Manila cross-region stamp is already live and separate from the five-stamp local rally.",
       "subtype": "stamp-rally",
       "obtainable": [
         {
@@ -619,7 +622,7 @@
               "method": "stamp-rally-reward",
               "shiny": true,
               "background": true,
-              "requirement": "Manila."
+              "requirement": "SM Mall of Asia, Manila (single MOA Sky stamp); Globe Location Background."
             }
           ]
         }
@@ -4536,9 +4539,12 @@
       "sources": [
         {
           "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026"
+        },
+        {
+          "url": "https://pokemongo.com/news/event-manila-30th-anniversary-2027"
         }
       ],
-      "notes": "Red PokéXciting! Pikachu remains available in the wild for one month after the event. A five-stamp GO Stamp Rally also continues afterward; its end date is not yet announced.",
+      "notes": "January 23–24, 10 a.m.–10 p.m. local time. Two free Timed Research tracks, themed Field Research, boosted spawns, Incense/Lure encounters and Gigantamax Kanto starters. The regional five-stamp rally at SM Mall of Asia awards Red Pikachu with the Globe Location Background and continues for about one month after the event (exact closing date unconfirmed). A separate, already-live cross-region stamp awards another encounter with the same background.",
       "subtype": "timed-research",
       "obtainable": [
         {
@@ -4549,6 +4555,12 @@
             {
               "method": "timed-research",
               "shiny": true
+            },
+            {
+              "method": "stamp-rally-reward",
+              "shiny": true,
+              "background": true,
+              "requirement": "Regional five-stamp rally at SM Mall of Asia; Globe Location Background."
             }
           ]
         },
@@ -4573,9 +4585,72 @@
               "shiny": true
             }
           ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Venusaur",
+          "form": "Gigantamax",
+          "methods": [
+            {
+              "method": "max-battle",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Charizard",
+          "form": "Gigantamax",
+          "methods": [
+            {
+              "method": "max-battle",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Blastoise",
+          "form": "Gigantamax",
+          "methods": [
+            {
+              "method": "max-battle",
+              "shiny": true
+            }
+          ]
         }
       ],
       "bonuses": [
+        {
+          "type": "xp",
+          "action": "pokestop-spin",
+          "multiplier": 2
+        },
+        {
+          "type": "trade-stardust",
+          "multiplier": 0.5,
+          "label": "50% less Stardust required for trades"
+        },
+        {
+          "type": "special-trade",
+          "amount": 2,
+          "label": "2 additional Special Trades"
+        },
+        {
+          "type": "lure-duration",
+          "duration_minutes": 60
+        },
+        {
+          "type": "xp",
+          "action": "nice-throw-or-better-catch",
+          "multiplier": 2,
+          "label": "2× XP for catching Pokémon with Nice Throws or better"
+        },
+        {
+          "type": "candy",
+          "action": "nice-throw-or-better-catch",
+          "label": "Increased Candy for catching Pokémon with Nice Throws or better"
+        },
         {
           "type": "snapshot",
           "amount": 5,
@@ -4584,6 +4659,10 @@
         {
           "type": "bonus-balloon",
           "label": "Bonus balloons appear once an hour during the event"
+        },
+        {
+          "type": "map-effect",
+          "label": "Special in-game map effect"
         }
       ]
     },
@@ -4605,9 +4684,12 @@
         },
         {
           "url": "https://ph.portal-pokemon.com/30th/topics/pokexciting_news0/"
+        },
+        {
+          "url": "https://pokemongo.com/news/event-manila-30th-anniversary-2027"
         }
       ],
-      "notes": "Red PokéXciting! Pikachu remains available as a wild encounter in Manila through February 24.",
+      "notes": "Red PokéXciting! Pikachu remains available in the wild in Manila through February 24. The regional rally also continues approximately one month after the event; its precise closing date is not confirmed and is not inferred from this wild-encounter date.",
       "obtainable": [
         {
           "type": "pokemon",
@@ -4617,11 +4699,6 @@
             {
               "method": "wild",
               "shiny": true
-            },
-            {
-              "method": "stamp-rally-reward",
-              "shiny": true,
-              "background": true
             }
           ]
         }
@@ -4753,16 +4830,437 @@
       "availability": {
         "type": "onsite",
         "locations": [
-          "Kaohsiung, Taiwan"
+          "Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan"
         ],
         "ticketed": true
       },
       "sources": [
         {
           "url": "https://pokemongo.com/en/news/save-the-date-go-tour-2027"
+        },
+        {
+          "url": "https://pokemongo.com/gotour/kaohsiung"
+        },
+        {
+          "url": "https://pokemongo.com/gotour/kaohsiung/gameplay"
+        },
+        {
+          "url": "https://pokemongo.com/news/type-null-and-silvally"
         }
       ],
-      "notes": "In-person Pokémon GO Tour: Alola in Kaohsiung. Ticket and gameplay details to be announced."
+      "notes": "February 19–21, 9 a.m.–5 p.m. local time on the selected ticket day. Four habitats, venue Island Challenge, city gameplay and add-ons. Citywide bonuses apply in Kaohsiung on the ticketed day. Type: Null debuts in raids; ticket holders can obtain Memory Shards early. Shiny Poipole Masterwork Research is awarded only once across in-person and global events. Ultra Night is separately ticketed.",
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Type: Null",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            },
+            {
+              "method": "special-research"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Silvally",
+          "methods": [
+            {
+              "method": "evolution",
+              "requirement": "50 Type: Null Candy and 20 buddy hearts; exchange Memory Shards for discs to change type."
+            }
+          ]
+        },
+        {
+          "type": "move",
+          "pokemon": "Silvally",
+          "methods": [
+            {
+              "method": "evolution",
+              "exclusive_move": "Multi-Attack"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Poipole",
+          "methods": [
+            {
+              "method": "special-research",
+              "shiny": true,
+              "paid": true,
+              "requirement": "Masterwork Research included with an event ticket; only one such research per Trainer."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Comfey",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs; shiny debut"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Elio’s cap",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            },
+            {
+              "method": "event",
+              "shiny": true,
+              "requirement": "GO Snapshot surprise encounter"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Selene’s beanie",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            },
+            {
+              "method": "event",
+              "shiny": true,
+              "requirement": "GO Snapshot surprise encounter"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Elio’s hat",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            },
+            {
+              "method": "event",
+              "shiny": true,
+              "requirement": "GO Snapshot surprise encounter"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Selene’s hat",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            },
+            {
+              "method": "event",
+              "shiny": true,
+              "requirement": "GO Snapshot surprise encounter"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Baile Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Pom-Pom Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Pa’u Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Sensu Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Solgaleo",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Lunala",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pyukumuku",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Koko",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Island Challenge at event venue"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Lele",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Island Challenge at event venue"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Bulu",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Island Challenge at event venue"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Fini",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Island Challenge at event venue"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "A",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "L",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "M",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "N",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "O",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "S",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "U",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "avatar",
+          "name": "GO Tour: Alola T-shirt",
+          "methods": [
+            {
+              "method": "code",
+              "paid": true,
+              "requirement": "Voucher included with physical event T-shirt purchase."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "shiny-chance",
+          "label": "Boosted shiny encounter chance"
+        },
+        {
+          "type": "hatch-distance",
+          "multiplier": 0.5
+        },
+        {
+          "type": "special-trade",
+          "amount": 6,
+          "label": "Up to six Special Trades per event day"
+        },
+        {
+          "type": "trade-stardust",
+          "multiplier": 0.5
+        },
+        {
+          "type": "buddy-heart",
+          "action": "playing",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "buddy-heart",
+          "action": "snapshot",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "buddy-heart",
+          "action": "new-place",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "buddy-heart",
+          "action": "route",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "raid-passes",
+          "amount": 9,
+          "label": "Up to nine daily Raid Passes from Gym spins"
+        },
+        {
+          "type": "raid-passes",
+          "amount": 18,
+          "paid": true,
+          "requirement": "Raid Lover add-on",
+          "label": "Up to 18 daily Raid Passes with Raid Lover"
+        },
+        {
+          "type": "snapshot",
+          "amount": 12,
+          "label": "Up to 12 event surprise encounters per ticketed day"
+        }
+      ]
     },
     {
       "name": "Pokémon GO Tour: Alola – Los Angeles",
@@ -4773,16 +5271,437 @@
       "availability": {
         "type": "onsite",
         "locations": [
-          "Los Angeles, California, USA"
+          "Rose Bowl Stadium and Brookside Golf Course, Pasadena, California, USA"
         ],
         "ticketed": true
       },
       "sources": [
         {
           "url": "https://pokemongo.com/en/news/save-the-date-go-tour-2027"
+        },
+        {
+          "url": "https://pokemongo.com/gotour/losangeles"
+        },
+        {
+          "url": "https://pokemongo.com/gotour/losangeles/gameplay"
+        },
+        {
+          "url": "https://pokemongo.com/news/type-null-and-silvally"
         }
       ],
-      "notes": "In-person Pokémon GO Tour: Alola in Los Angeles. Ticket and gameplay details to be announced."
+      "notes": "February 19–21, 9 a.m.–5 p.m. local time on the selected ticket day. Four habitats, venue Island Challenge, city gameplay and add-ons. Citywide bonuses apply in Los Angeles and Orange counties on the ticketed day. Type: Null debuts in raids; ticket holders can obtain Memory Shards early. Shiny Poipole Masterwork Research is awarded only once across in-person and global events. Ultra Night is separately ticketed.",
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Type: Null",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            },
+            {
+              "method": "special-research"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Silvally",
+          "methods": [
+            {
+              "method": "evolution",
+              "requirement": "50 Type: Null Candy and 20 buddy hearts; exchange Memory Shards for discs to change type."
+            }
+          ]
+        },
+        {
+          "type": "move",
+          "pokemon": "Silvally",
+          "methods": [
+            {
+              "method": "evolution",
+              "exclusive_move": "Multi-Attack"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Poipole",
+          "methods": [
+            {
+              "method": "special-research",
+              "shiny": true,
+              "paid": true,
+              "requirement": "Masterwork Research included with an event ticket; only one such research per Trainer."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Comfey",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs; shiny debut"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Elio’s cap",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            },
+            {
+              "method": "event",
+              "shiny": true,
+              "requirement": "GO Snapshot surprise encounter"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Selene’s beanie",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            },
+            {
+              "method": "event",
+              "shiny": true,
+              "requirement": "GO Snapshot surprise encounter"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Elio’s hat",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            },
+            {
+              "method": "event",
+              "shiny": true,
+              "requirement": "GO Snapshot surprise encounter"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Selene’s hat",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            },
+            {
+              "method": "event",
+              "shiny": true,
+              "requirement": "GO Snapshot surprise encounter"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Baile Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Pom-Pom Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Pa’u Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Sensu Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Solgaleo",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Lunala",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pyukumuku",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            },
+            {
+              "method": "field-research",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Koko",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Island Challenge at event venue"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Lele",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Island Challenge at event venue"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Bulu",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Island Challenge at event venue"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Fini",
+          "methods": [
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "requirement": "Island Challenge at event venue"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "A",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "L",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "M",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "N",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "O",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "S",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "U",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "avatar",
+          "name": "GO Tour: Alola T-shirt",
+          "methods": [
+            {
+              "method": "code",
+              "paid": true,
+              "requirement": "Voucher included with physical event T-shirt purchase."
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "shiny-chance",
+          "label": "Boosted shiny encounter chance"
+        },
+        {
+          "type": "hatch-distance",
+          "multiplier": 0.5
+        },
+        {
+          "type": "special-trade",
+          "amount": 6,
+          "label": "Up to six Special Trades per event day"
+        },
+        {
+          "type": "trade-stardust",
+          "multiplier": 0.5
+        },
+        {
+          "type": "buddy-heart",
+          "action": "playing",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "buddy-heart",
+          "action": "snapshot",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "buddy-heart",
+          "action": "new-place",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "buddy-heart",
+          "action": "route",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "raid-passes",
+          "amount": 9,
+          "label": "Up to nine daily Raid Passes from Gym spins"
+        },
+        {
+          "type": "raid-passes",
+          "amount": 18,
+          "paid": true,
+          "requirement": "Raid Lover add-on",
+          "label": "Up to 18 daily Raid Passes with Raid Lover"
+        },
+        {
+          "type": "snapshot",
+          "amount": 12,
+          "label": "Up to 12 event surprise encounters per ticketed day"
+        }
+      ]
     },
     {
       "name": "Pokémon 30th Anniversary Mall Exploration – SM Davao",
@@ -4836,9 +5755,466 @@
       "sources": [
         {
           "url": "https://pokemongo.com/en/news/save-the-date-go-tour-2027"
+        },
+        {
+          "url": "https://pokemongo.com/gotour/global"
+        },
+        {
+          "url": "https://pokemongo.com/news/type-null-and-silvally"
         }
       ],
-      "notes": "Worldwide Pokémon GO Tour: Alola. Gameplay details to be announced."
+      "notes": "February 27–28, 10 a.m.–6 p.m. local time. Free global gameplay; optional US$14.99 ticket includes Shiny Poipole Masterwork Research, Sun/Moon branching Timed Research with corresponding badge and Special Background Solgaleo or Lunala, and other bonuses. Lunala raids on Saturday and Solgaleo on Sunday. Most trade and buddy bonuses run throughout both days. Paid regional evolutions and Raid Pass bonus apply all day; shiny and Incense boosts run during event hours. Type: Null raids and Memory Shards arrive ahead of the weekend on February 22.",
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Type: Null",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            },
+            {
+              "method": "special-research"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Silvally",
+          "methods": [
+            {
+              "method": "evolution",
+              "requirement": "50 Type: Null Candy and 20 buddy hearts; exchange Memory Shards for discs to change type."
+            }
+          ]
+        },
+        {
+          "type": "move",
+          "pokemon": "Silvally",
+          "methods": [
+            {
+              "method": "evolution",
+              "exclusive_move": "Multi-Attack"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Poipole",
+          "methods": [
+            {
+              "method": "special-research",
+              "shiny": true,
+              "paid": true,
+              "requirement": "Masterwork Research included with an event ticket; only one such research per Trainer."
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Comfey",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs; shiny debut"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Elio’s cap",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Selene’s beanie",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Elio’s hat",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pikachu",
+          "costume": "Selene’s hat",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Baile Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Pom-Pom Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Pa’u Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Oricorio",
+          "form": "Sensu Style",
+          "methods": [
+            {
+              "method": "egg",
+              "shiny": true,
+              "requirement": "10 km Eggs"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Koko",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            },
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Lele",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            },
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Bulu",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            },
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Tapu Fini",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            },
+            {
+              "method": "incense",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Solgaleo",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "start": "2027-02-28",
+              "end": "2027-02-28"
+            },
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "background": true,
+              "paid": true,
+              "requirement": "Sun Version path"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Lunala",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true,
+              "start": "2027-02-27",
+              "end": "2027-02-27"
+            },
+            {
+              "method": "timed-research",
+              "shiny": true,
+              "background": true,
+              "paid": true,
+              "requirement": "Moon Version path"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pyukumuku",
+          "methods": [
+            {
+              "method": "field-research",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "A",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true,
+              "paid": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "L",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true,
+              "paid": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "M",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true,
+              "paid": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "N",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true,
+              "paid": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "O",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true,
+              "paid": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "S",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true,
+              "paid": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "U",
+          "methods": [
+            {
+              "method": "incense",
+              "shiny": true,
+              "paid": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Raichu",
+          "form": "Alolan",
+          "methods": [
+            {
+              "method": "evolution",
+              "paid": true,
+              "requirement": "Evolve Pikachu during the event with a global ticket"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Exeggutor",
+          "form": "Alolan",
+          "methods": [
+            {
+              "method": "evolution",
+              "paid": true,
+              "requirement": "Evolve Exeggcute during the event with a global ticket"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Marowak",
+          "form": "Alolan",
+          "methods": [
+            {
+              "method": "evolution",
+              "paid": true,
+              "requirement": "Evolve Cubone during the event with a global ticket"
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "special-trade",
+          "amount": 6,
+          "label": "Up to six Special Trades per event day"
+        },
+        {
+          "type": "trade-stardust",
+          "multiplier": 0.5
+        },
+        {
+          "type": "buddy-heart",
+          "action": "playing",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "buddy-heart",
+          "action": "snapshot",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "buddy-heart",
+          "action": "new-place",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "buddy-heart",
+          "action": "route",
+          "amount": 3,
+          "label": "Up to three buddy hearts per day for this activity; six with Poffin."
+        },
+        {
+          "type": "shiny-chance",
+          "paid": true,
+          "label": "Boosted shiny encounter chance"
+        },
+        {
+          "type": "incense-duration",
+          "multiplier": 2,
+          "paid": true
+        },
+        {
+          "type": "raid-passes",
+          "amount": 9,
+          "paid": true,
+          "label": "Up to nine daily Raid Passes from Gym spins"
+        },
+        {
+          "type": "adventure-effect-duration",
+          "multiplier": 2,
+          "paid": true,
+          "requirement": "Sun Version: Sunsteel Strike"
+        },
+        {
+          "type": "candy",
+          "action": "raid",
+          "amount": 5,
+          "paid": true,
+          "requirement": "Sun Version: Solgaleo raids"
+        },
+        {
+          "type": "adventure-effect-duration",
+          "multiplier": 2,
+          "paid": true,
+          "requirement": "Moon Version: Moongeist Beam"
+        },
+        {
+          "type": "candy",
+          "action": "raid",
+          "amount": 5,
+          "paid": true,
+          "requirement": "Moon Version: Lunala raids"
+        }
+      ]
     },
     {
       "name": "Pokémon 30th Anniversary Mall Exploration – SM CDO Downtown",
@@ -10461,7 +11837,446 @@
         }
       ],
       "notes": "January 19 at 10:00 a.m.–January 25 at 8:00 p.m. local time. Free rewards include themed encounters, a Rainy Lure Module, Premium Battle Pass and Golden Razz Berries. Deluxe costs US$4.99, or US$6.99 with six extra ranks, and includes extra encounters, an avatar pose and items. Claim unlocked rewards by January 27 at 8:00 p.m. local time."
+    },
+    {
+      "name": "GO Tour: Alola – Ultra Night (Kaohsiung)",
+      "identifier": "go-tour-alola-ultra-night-kaohsiung-2027",
+      "type": "event",
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "availability": {
+        "type": "onsite",
+        "locations": [
+          "Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan"
+        ],
+        "ticketed": true
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Nihilego",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Buzzwole",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pheromosa",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Xurkitree",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Celesteela",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Kartana",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Guzzlord",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Stakataka",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Blacephalon",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "A",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "L",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "R",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "T",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "U",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "xp",
+          "action": "raid-completion",
+          "amount": 5000
+        },
+        {
+          "type": "candy",
+          "action": "catch",
+          "multiplier": 2
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/gotour/kaohsiung/ultra-night"
+        }
+      ],
+      "notes": "Separately paid evening add-on on February 19, 20 or 21, 5–7 p.m. local time. Rotating Ultra Beast raids and short Timed Research tied to each featured raid. Main GO Tour ticket required."
+    },
+    {
+      "name": "GO Tour: Alola – Ultra Night (Los Angeles)",
+      "identifier": "go-tour-alola-ultra-night-los-angeles-2027",
+      "type": "event",
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "availability": {
+        "type": "onsite",
+        "locations": [
+          "Rose Bowl Stadium and Brookside Golf Course, Pasadena, California, USA"
+        ],
+        "ticketed": true
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Nihilego",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Buzzwole",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Pheromosa",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Xurkitree",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Celesteela",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Kartana",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Guzzlord",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Stakataka",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Blacephalon",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "A",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "L",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "R",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "T",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Unown",
+          "form": "U",
+          "methods": [
+            {
+              "method": "wild",
+              "shiny": true
+            }
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "type": "xp",
+          "action": "raid-completion",
+          "amount": 5000
+        },
+        {
+          "type": "candy",
+          "action": "catch",
+          "multiplier": 2
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/gotour/losangeles/ultra-night"
+        }
+      ],
+      "notes": "Separately paid evening add-on on February 19, 20 or 21, 6–8 p.m. local time. Rotating Ultra Beast raids and short Timed Research tied to each featured raid. Main GO Tour ticket required."
+    },
+    {
+      "name": "Type: Null – GO Tour pre-event raids",
+      "identifier": "type-null-go-tour-pre-event-raids-2027",
+      "type": "event",
+      "start": "2027-02-22",
+      "end": "2027-02-26",
+      "availability": {
+        "type": "global"
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Type: Null",
+          "methods": [
+            {
+              "method": "raid",
+              "shiny": true
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Silvally",
+          "methods": [
+            {
+              "method": "evolution",
+              "requirement": "50 Type: Null Candy and 20 buddy hearts; exchange Memory Shards for discs to change type."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/type-null-and-silvally"
+        },
+        {
+          "url": "https://pokemongo.com/gotour/global"
+        }
+      ],
+      "notes": "All Trainers can receive Memory Shards from Type: Null raids starting February 22. This pre-event bar runs until the global GO Tour weekend, which continues Type: Null raids. Post-Tour raid rotations are not yet announced."
+    },
+    {
+      "name": "Type: Null Special Research",
+      "identifier": "type-null-special-research-2027",
+      "type": "special-research",
+      "start": "2027-02-22",
+      "end": null,
+      "availability": {
+        "type": "global"
+      },
+      "obtainable": [
+        {
+          "type": "pokemon",
+          "pokemon": "Type: Null",
+          "methods": [
+            {
+              "method": "special-research"
+            }
+          ]
+        },
+        {
+          "type": "pokemon",
+          "pokemon": "Silvally",
+          "methods": [
+            {
+              "method": "evolution",
+              "requirement": "50 Type: Null Candy and 20 buddy hearts; exchange Memory Shards for discs to change type."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pokemongo.com/gotour/global"
+        },
+        {
+          "url": "https://pokemongo.com/news/type-null-and-silvally"
+        }
+      ],
+      "notes": "The Global event page specifies February 22 at 10 a.m. local time for free branching Special Research. The debut article also confirms availability during February 27–28. Starting March 1, ongoing access is for Trainers level 33 or higher. Research includes Type: Null and a choice of Grass-, Fire- or Water-type Memory Shards. Ticketed in-person research is separate."
     }
   ],
-  "updated_at": "2026-12-22T01:21:16.018Z"
+  "updated_at": "2026-12-25T19:45:43.478Z"
 }
